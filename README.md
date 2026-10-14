@@ -10,6 +10,6 @@ I live in Tabriz in IRAN
 - [Salary Prediction](https://github.com/A-coder8/Salary-Prediction-ML)
 - [Student Score Prediction](https://github.com/A-coder8/Student-Score-Prediction)
 - [Classification Disease Symptom](https://github.com/A-coder8/Classification_disease_symptom)
-
+- [more...](https://github.com/A-coder8?tab=repositories)
 ## 🛠️ Skills
 Python • Cpp • HTML/CSS • JS • Machine Learning • Linux • GitHub 
