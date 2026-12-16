@@ -14,5 +14,5 @@ I live in Tabriz in IRAN
 ## 🛠️ Skills
 Python • Cpp • HTML/CSS • JS • Machine Learning • Linux • GitHub 
 
-**Telegram ID:** @A_CODER8
-**Telegram Channel:** https://t.me/A_CODER_Channel
+- **Telegram ID:** @A_CODER8
+- **Telegram Channel:** https://t.me/A_CODER_Channel
